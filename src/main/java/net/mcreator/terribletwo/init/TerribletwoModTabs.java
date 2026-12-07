@@ -117,6 +117,7 @@ public class TerribletwoModTabs {
 				tabData.accept(TerribletwoModItems.LEAN_CHUNKS.get());
 				tabData.accept(TerribletwoModItems.LEAN_BRICK.get());
 				tabData.accept(TerribletwoModItems.RAIN.get());
+				tabData.accept(TerribletwoModItems.SUN.get());
 				tabData.accept(TerribletwoModItems.CRINGETANIUM.get());
 				tabData.accept(TerribletwoModItems.THE_ORB.get());
 				tabData.accept(TerribletwoModItems.COSMIC_KUSH.get());
@@ -192,6 +193,7 @@ public class TerribletwoModTabs {
 				tabData.accept(TerribletwoModItems.PLACING_BLOCKS.get());
 				tabData.accept(TerribletwoModItems.LIVING_TOMBSTONE.get());
 				tabData.accept(TerribletwoModItems.WEEZER.get());
+				tabData.accept(TerribletwoModItems.KIRK.get());
 				tabData.accept(TerribletwoModItems.THE_END.get());
 				tabData.accept(TerribletwoModItems.SECRET_ENDING.get());
 				tabData.accept(TerribletwoModItems.YELL.get());

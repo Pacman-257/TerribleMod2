@@ -35,7 +35,7 @@ import net.mcreator.terribletwo.init.TerribletwoModItems;
 public class AthleticSteveEntity extends Monster {
 	public AthleticSteveEntity(EntityType<AthleticSteveEntity> type, Level world) {
 		super(type, world);
-		xpReward = 0;
+		xpReward = 15;
 		setNoAi(false);
 		setPersistenceRequired();
 		this.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(TerribletwoModItems.WEET.get()));

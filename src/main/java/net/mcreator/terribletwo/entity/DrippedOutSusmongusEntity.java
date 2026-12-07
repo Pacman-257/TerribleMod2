@@ -44,7 +44,7 @@ import net.mcreator.terribletwo.init.TerribletwoModEntities;
 public class DrippedOutSusmongusEntity extends Animal {
 	public DrippedOutSusmongusEntity(EntityType<DrippedOutSusmongusEntity> type, Level world) {
 		super(type, world);
-		xpReward = 0;
+		xpReward = 100;
 		setNoAi(false);
 		setPersistenceRequired();
 		refreshDimensions();

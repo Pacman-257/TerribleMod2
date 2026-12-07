@@ -34,7 +34,7 @@ public class TrueOurpleTooltipProcedure {
 			return;
 		if (itemstack.getItem() == TerribletwoModItems.THE_OURPAL_SWORD.get()) {
 			if (Screen.hasShiftDown()) {
-				tooltip.add(4, Component.literal("\u00A7oHas a high chance to deal cause an instakill."));
+				tooltip.add(4, Component.literal("\u00A7oHas a high chance to cause an instakill."));
 			} else {
 				tooltip.add(Component.literal("\u00A7oPress SHIFT to see abilites."));
 			}

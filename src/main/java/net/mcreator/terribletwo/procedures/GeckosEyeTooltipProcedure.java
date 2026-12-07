@@ -34,7 +34,9 @@ public class GeckosEyeTooltipProcedure {
 			return;
 		if (itemstack.getItem() == TerribletwoModItems.GECKOS_EYE.get()) {
 			if (Screen.hasShiftDown()) {
-				tooltip.add(2, Component.literal("\u00A7oHolding this item in your main hand highlights entities, grants night vision, & turns you invisible."));
+				tooltip.add(2, Component.literal("\u00A7oHolding this item in your main-hand highlights entities, turns you invisible & grants you night vision."));
+				tooltip.add(3, Component.literal(" "));
+				tooltip.add(4, Component.literal("\u00A7oHolding this item in your off-hand highlights entities including yourself & grants you night vision."));
 			} else {
 				tooltip.add(Component.literal("\u00A7oPress SHIFT to see abilites."));
 			}

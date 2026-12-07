@@ -25,9 +25,15 @@ public class CSpikeItem extends Item {
 
 	@Override
 	@OnlyIn(Dist.CLIENT)
+	public boolean isFoil(ItemStack itemstack) {
+		return true;
+	}
+
+	@Override
+	@OnlyIn(Dist.CLIENT)
 	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, context, list, flag);
-		list.add(Component.literal("\u00A7oRaises spikes below entites in a 40 block radius, deals moderate damage."));
+		list.add(Component.literal("\u00A7oRaises spikes in a burst of 3 on any entity in a 40 block radius."));
 	}
 
 	@Override

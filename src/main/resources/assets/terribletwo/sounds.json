@@ -444,15 +444,6 @@
       }
     ]
   },
-  "brokencrit": {
-    "subtitle": "subtitles.brokencrit",
-    "sounds": [
-      {
-        "name": "terribletwo:brokencrit",
-        "stream": false
-      }
-    ]
-  },
   "ourpletruhit": {
     "sounds": [
       {
@@ -2806,6 +2797,33 @@
       {
         "name": "terribletwo:weezer",
         "stream": true
+      }
+    ]
+  },
+  "brokencrit": {
+    "subtitle": "subtitles.brokencrit",
+    "sounds": [
+      {
+        "name": "terribletwo:parry_shr1zj4",
+        "stream": false
+      }
+    ]
+  },
+  "kirk": {
+    "subtitle": "subtitles.kirk",
+    "sounds": [
+      {
+        "name": "terribletwo:we_are_charlie_kirk",
+        "stream": true
+      }
+    ]
+  },
+  "ringingnailqte": {
+    "subtitle": "subtitles.ringingnailqte",
+    "sounds": [
+      {
+        "name": "terribletwo:ringingnailqte",
+        "stream": false
       }
     ]
   }

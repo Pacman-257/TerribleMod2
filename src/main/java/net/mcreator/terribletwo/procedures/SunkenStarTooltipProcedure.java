@@ -34,7 +34,7 @@ public class SunkenStarTooltipProcedure {
 			return;
 		if (itemstack.getItem() == TerribletwoModItems.SUNKEN_STAR.get()) {
 			if (Screen.hasShiftDown()) {
-				tooltip.add(2, Component.literal("\u00A7oRight-clicking grants 2 seconds of immunity & teleports you 8 blocks in any direction."));
+				tooltip.add(2, Component.literal("\u00A7oRight-clicking grants a second of immunity & teleports you 8 blocks in any direction."));
 			} else {
 				tooltip.add(Component.literal("\u00A7oPress SHIFT to see abilites."));
 			}

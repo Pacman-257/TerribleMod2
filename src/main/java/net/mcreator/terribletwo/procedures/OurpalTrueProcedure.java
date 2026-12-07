@@ -32,7 +32,7 @@ public class OurpalTrueProcedure {
 		}
 		multplier = 1;
 		additonaldamage = 20 * multplier;
-		critchance = 0.3;
+		critchance = 0.2;
 		if (Math.random() < critchance && !(!world.getEntitiesOfClass(BoosEntity.class, AABB.ofSize(new Vec3(x, y, z), 192, 192, 192), e -> true).isEmpty())
 				&& world.getLevelData().getGameRules().getBoolean(TerribletwoModGameRules.TM_2_OURPAL_CRITS) == true) {
 			if (world.getLevelData().getGameRules().getBoolean(TerribletwoModGameRules.TM_2_OURPAL_HITSTOP) == true) {

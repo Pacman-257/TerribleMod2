@@ -44,7 +44,6 @@ public class TerribletwoModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> BASKETBALL = REGISTRY.register("basketball", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "basketball")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> SHOESQUEAK = REGISTRY.register("shoesqueak", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "shoesqueak")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> GODSTHEME = REGISTRY.register("godstheme", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "godstheme")));
-	public static final DeferredHolder<SoundEvent, SoundEvent> BROKENCRIT = REGISTRY.register("brokencrit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "brokencrit")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> OURPLETRUHIT = REGISTRY.register("ourpletruhit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "ourpletruhit")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> HLSLIVE = REGISTRY.register("hlslive", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "hlslive")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> HLSHIT = REGISTRY.register("hlshit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "hlshit")));
@@ -176,4 +175,7 @@ public class TerribletwoModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> LOSTHAVEN = REGISTRY.register("losthaven", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "losthaven")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> SHIADEATH = REGISTRY.register("shiadeath", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "shiadeath")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> WEEZER = REGISTRY.register("weezer", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "weezer")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> BROKENCRIT = REGISTRY.register("brokencrit", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "brokencrit")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> KIRK = REGISTRY.register("kirk", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "kirk")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> RINGINGNAILQTE = REGISTRY.register("ringingnailqte", () -> SoundEvent.createVariableRangeEvent(new ResourceLocation("terribletwo", "ringingnailqte")));
 }

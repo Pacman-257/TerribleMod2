@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
+    "terribletwo:diamond_crowbar",
+    "terribletwo:golden_crowbar",
+    "terribletwo:crowbar",
     "terribletwo:golden_scar",
     "terribletwo:christmas_gun",
     "terribletwo:chainmail_sword",

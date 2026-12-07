@@ -35,7 +35,7 @@ public abstract class BasedtaniuArmorItem extends ArmorItem {
 				map.put(ArmorItem.Type.CHESTPLATE, 24);
 				map.put(ArmorItem.Type.HELMET, 8);
 				map.put(ArmorItem.Type.BODY, 24);
-			}), 9, BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), () -> Ingredient.of(new ItemStack(TerribletwoModItems.BASEDTANIUM.get())), List.of(new ArmorMaterial.Layer(new ResourceLocation("terribletwo:basedtaniu"))), 3f, 0f);
+			}), 9, BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), () -> Ingredient.of(new ItemStack(TerribletwoModItems.BASEDTANIUM.get())), List.of(new ArmorMaterial.Layer(new ResourceLocation("terribletwo:basedtaniu"))), 5f, 0f);
 			registerHelper.register(new ResourceLocation("terribletwo:basedtaniu_armor"), armorMaterial);
 			ARMOR_MATERIAL = BuiltInRegistries.ARMOR_MATERIAL.wrapAsHolder(armorMaterial);
 		});

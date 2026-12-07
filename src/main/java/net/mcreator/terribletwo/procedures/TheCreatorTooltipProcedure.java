@@ -34,8 +34,7 @@ public class TheCreatorTooltipProcedure {
 			return;
 		if (itemstack.getItem() == TerribletwoModItems.THE_CREATOR.get()) {
 			if (Screen.hasShiftDown()) {
-				tooltip.add(2, Component.literal("\u00A7oGrants status effects on death."));
-				tooltip.add(3, Component.literal("\u00A7oFor the effect to activate, you must click the Title Screen button, then respawn."));
+				tooltip.add(2, Component.literal("\u00A7oGrants multiple high-level status effects on death."));
 			} else {
 				tooltip.add(Component.literal("\u00A7oPress SHIFT to see abilites."));
 			}

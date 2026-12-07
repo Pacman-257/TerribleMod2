@@ -42,6 +42,7 @@ import net.mcreator.terribletwo.item.TheBlueHatItem;
 import net.mcreator.terribletwo.item.TheAnthologyItem;
 import net.mcreator.terribletwo.item.SusbucketItem;
 import net.mcreator.terribletwo.item.SunkenStarItem;
+import net.mcreator.terribletwo.item.SunItem;
 import net.mcreator.terribletwo.item.StrongerThanYouItem;
 import net.mcreator.terribletwo.item.StairGrenadeItem;
 import net.mcreator.terribletwo.item.SplashBottleofPissItem;
@@ -86,6 +87,7 @@ import net.mcreator.terribletwo.item.LeanBrickItem;
 import net.mcreator.terribletwo.item.LaserItem;
 import net.mcreator.terribletwo.item.KiteItem;
 import net.mcreator.terribletwo.item.KissItem;
+import net.mcreator.terribletwo.item.KirkItem;
 import net.mcreator.terribletwo.item.IllegalPlanePartItem;
 import net.mcreator.terribletwo.item.HollowPurpleItemItem;
 import net.mcreator.terribletwo.item.GuffSoulItem;
@@ -389,6 +391,8 @@ public class TerribletwoModItems {
 	public static final DeferredHolder<Item, Item> LONGPLIER = REGISTRY.register("longplier", LongplierItem::new);
 	public static final DeferredHolder<Item, Item> SPRINGTRAP_SPAWN_EGG = REGISTRY.register("springtrap_spawn_egg", () -> new DeferredSpawnEggItem(TerribletwoModEntities.SPRINGTRAP, -16751104, -16777216, new Item.Properties()));
 	public static final DeferredHolder<Item, Item> WEEZER = REGISTRY.register("weezer", WeezerItem::new);
+	public static final DeferredHolder<Item, Item> KIRK = REGISTRY.register("kirk", KirkItem::new);
+	public static final DeferredHolder<Item, Item> SUN = REGISTRY.register("sun", SunItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items

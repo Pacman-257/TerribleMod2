@@ -16,6 +16,7 @@ import net.minecraft.world.effect.MobEffect;
 import net.minecraft.core.registries.Registries;
 
 import net.mcreator.terribletwo.procedures.MugsEffectEffectExpiresProcedure;
+import net.mcreator.terribletwo.procedures.FlashbangedEffectExpiresProcedure;
 import net.mcreator.terribletwo.procedures.BarqsBiteEffectExpiresProcedure;
 import net.mcreator.terribletwo.potion.MugsEffectMobEffect;
 import net.mcreator.terribletwo.potion.LTGCutsceneMobEffect;
@@ -56,6 +57,8 @@ public class TerribletwoModMobEffects {
 			BarqsBiteEffectExpiresProcedure.execute(entity.level(), entity);
 		} else if (effectInstance.getEffect().is(MUGS_EFFECT)) {
 			MugsEffectEffectExpiresProcedure.execute(entity.level(), entity);
+		} else if (effectInstance.getEffect().is(FLASHBANGED)) {
+			FlashbangedEffectExpiresProcedure.execute(entity);
 		}
 	}
 }

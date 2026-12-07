@@ -47,7 +47,7 @@ import net.mcreator.terribletwo.init.TerribletwoModEntities;
 public class SusmongusEntity extends TamableAnimal {
 	public SusmongusEntity(EntityType<SusmongusEntity> type, Level world) {
 		super(type, world);
-		xpReward = 0;
+		xpReward = 5;
 		setNoAi(false);
 		setPersistenceRequired();
 		refreshDimensions();

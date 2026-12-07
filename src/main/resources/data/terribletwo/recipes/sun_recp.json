@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "pea",
+  "category": "equipment",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "terribletwo:sun"
+    }
+  },
+  "result": {
+    "id": "terribletwo:seed_packet",
+    "count": 1
+  }
+}

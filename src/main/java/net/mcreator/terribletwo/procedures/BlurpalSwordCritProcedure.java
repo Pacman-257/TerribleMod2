@@ -25,13 +25,13 @@ public class BlurpalSwordCritProcedure {
 		double additonaldamage = 0;
 		multplier = 1;
 		additonaldamage = 2 * multplier;
-		critchance = 0.4;
+		critchance = 0.25;
 		if (Math.random() < critchance && !(!world.getEntitiesOfClass(BoosEntity.class, AABB.ofSize(new Vec3(x, y, z), 192, 192, 192), e -> true).isEmpty())
 				&& world.getLevelData().getGameRules().getBoolean(TerribletwoModGameRules.TM_2_OURPAL_CRITS) == true) {
 			if (world.getLevelData().getGameRules().getBoolean(TerribletwoModGameRules.TM_2_OURPAL_HITSTOP) == true) {
 				OurpalHitstopProcedure.execute(world, x, y, z, entity);
 			}
-			entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("terribletwo:crit")))), (float) (additonaldamage * 8));
+			entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("terribletwo:crit")))), (float) (additonaldamage * 6.5));
 			if (world instanceof Level _level) {
 				if (!_level.isClientSide()) {
 					_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.get(new ResourceLocation("terribletwo:brokencrit")), SoundSource.PLAYERS, 1, 1);
